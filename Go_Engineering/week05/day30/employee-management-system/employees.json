@@ -1,0 +1,20 @@
+[
+    {
+        "id": "EMP001",
+        "name": "Saamuel Ali",
+        "age": 26,
+        "department": "Backend Engineering"
+    },
+    {
+        "id": "EMP002",
+        "name": "John Peter",
+        "age": 30,
+        "department": "IT"
+    },
+    {
+        "id": "EMP003",
+        "name": "David",
+        "age": 65,
+        "department": "Engineering"
+    }
+]
